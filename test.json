@@ -1,0 +1,15 @@
+{
+  "agents": {},
+  "tools": {},
+  "router": {
+    "default_agent_rate_limit_rps": 10.0,
+    "default_agent_rate_burst": 20,
+    "default_agent_quota_total": 1000,
+    "default_agent_quota_window": 3600,
+    "default_tool_rate_limit_rps": 5.0,
+    "default_tool_rate_burst": 10,
+    "default_tool_quota_total": 500,
+    "default_tool_quota_window": 3600,
+    "priority_threshold": 5
+  }
+}

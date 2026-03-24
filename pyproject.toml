@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agora-implement-an-agent-workload-throttling-f"
+version = "0.1.0"
+description = "Implement an Agent Workload Throttling & Fair-Share Router"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "flask>=2.0.0",
+]
+
+[tool.setuptools]
+py-modules = ["main", "config_manager"]
